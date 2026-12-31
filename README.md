@@ -74,5 +74,4 @@ Foreground only (keep the screen on). GPS speed is approximate. OSRM and Nominat
 ## Future ideas
 Voice alerts, wake lock, installable app, self-hosted routing.
 
-## Screenshots
-Add after your first ride: login, home, ride screen, alert.
+added smnapshots of the application in snap shot folder
