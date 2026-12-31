@@ -1,0 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Barlow+Condensed:wght@700&display=swap');
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+body { font-family: Barlow, system-ui, sans-serif; background: #eef1f3; color: #1e293b; }
+@layer components {
+  .title { font: 700 2rem/1 'Barlow Condensed', sans-serif; }
+  .heading { font: 700 1.4rem 'Barlow Condensed', sans-serif; margin-bottom: .4rem; }
+  .input { display: block; width: 100%; border: 1px solid #64748b; border-radius: .25rem; padding: .5rem; background: white; }
+  .btn { background: #14532d; color: white; font-weight: 600; border-radius: .25rem; padding: .5rem 1rem; }
+  .sign { font: 700 1.4rem/1.1 'Barlow Condensed', sans-serif; min-height: 4.5rem; border: 3px solid white; border-radius: .6rem; box-shadow: 0 0 0 2px #1e293b; }
+}
